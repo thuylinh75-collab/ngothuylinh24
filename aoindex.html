@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAX Shop GENZ</title>
+
+    <style>
+        .store-info {
+            padding: 50px;
+        }
+
+        .store-info h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 36px;
+        }
+
+        .info-box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            line-height: 2;
+        }
+
+        .social {
+            margin-top: 20px;
+        }
+
+        .social a {
+            display: inline-block;
+            margin-right: 15px;
+            text-decoration: none;
+            background: #111;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .social a:hover {
+            background: #ffcc00;
+            color: black;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #111;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ffcc00;
+        }
+
+        .cart-icon {
+            background: #ffcc00;
+            color: black;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .hero {
+            height: 400px;
+            background: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1600') center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .products {
+            padding: 50px;
+        }
+
+        .products h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 36px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card-body h3 {
+            margin-bottom: 10px;
+        }
+
+        .price {
+            color: red;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            background: #111;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ffcc00;
+            color: black;
+        }
+
+        .cart {
+            background: white;
+            margin: 40px;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .cart h2 {
+            margin-bottom: 20px;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .total {
+            font-size: 24px;
+            margin-top: 20px;
+            color: red;
+        }
+
+        .checkout-btn {
+            margin-top: 20px;
+            width: 100%;
+            padding: 15px;
+            font-size: 18px;
+            background: green;
+        }
+    </style>
+    <section class="store-info">
+
+        <h2>Thông Tin Cửa Hàng</h2>
+
+        <div class="info-box">
+
+            <p><strong>🏪 Tên Shop:</strong> DAX SHOP GENZ</p>
+
+            <p><strong>📍 Địa chỉ:</strong>
+                서울 강복구 노해로 126 1 층
+            </p>
+
+            <p><strong>📞 Số điện thoại:</strong>
+                010-2155-0910
+            </p>
+
+            <p><strong>📧 Email:</strong>
+                daxshop@gmail.com
+            </p>
+
+            <p><strong>🕒 Giờ mở cửa:</strong>
+                08:00 - 22:00
+            </p>
+
+            <div class="social">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">TikTok</a>
+            </div>
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.457942364195!2d106.68217117583752!3d10.776530659196775!2m3!1f0!2f0!3f0!"
+                width="100%" height="300" style="border:0; margin-top:20px; border-radius:10px;" allowfullscreen=""
+                loading="lazy">
+            </iframe>
+
+        </div>
+
+    </section>
+    footer
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">FASHION SHOP</div>
+        <div class="cart-icon">
+            🛒 Giỏ hàng: <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Shop Thời Trang Nam & Nữ</h1>
+    </section>
+
+    <section class="products">
+        <h2>Sản Phẩm</h2>
+
+        <div class="product-grid">
+
+            <div class="product-grid">
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=1200">
+                    <div class="card-body">
+                        <h3>Hoodie Local Brand</h3>
+                        <div class="price">450000</div>
+                        <button onclick="addToCart('Hoodie Local Brand',450000)">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1200">
+                    <div class="card-body">
+                        <h3>Quần Baggy Genz</h3>
+                        <div class="price">390000</div>
+                        <button onclick="addToCart('Quần Baggy Genz',390000)">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1495385794356-15371f348c31?q=80&w=1200">
+                    <div class="card-body">
+                        <h3>Áo Sweater Ulzzang</h3>
+                        <div class="price">420000</div>
+                        <button onclick="addToCart('Áo Sweater Ulzzang',420000)">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200">
+                    <div class="card-body">
+                        <h3>Set Váy Genz Nữ</h3>
+                        <div class="price">520000</div>
+                        <button onclick="addToCart('Set Váy Genz Nữ',520000)">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200">
+                    <div class="card-body">
+                        <h3>Áo Croptop Nữ</h3>
+                        <div class="price">280000</div>
+                        <button onclick="addToCart('Áo Croptop Nữ',280000)">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200">
+                    <div class="card-body">
+                        <h3>Quần Jean Rách</h3>
+                        <div class="price">480000</div>
+                        <button onclick="addToCart('Quần Jean Rách',480000)">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=1200">
+                    <div class="card-body">
+                        <h3>Áo Baby Tee</h3>
+                        <div class="price">250000</div>
+                        <button onclick="addToCart('Áo Baby Tee',250000)">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1200">
+                    <div class="card-body">
+                        <h3>Áo Sơ Mi Oversize</h3>
+                        <div class="price">430000</div>
+                        <button onclick="addToCart('Áo Sơ Mi Oversize',430000)">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?q=80&w=1200">
+                    <div class="card-body">
+                        <h3>Áo Khoác Streetwear</h3>
+                        <div class="price">690000</div>
+                        <button onclick="addToCart('Áo Khoác Streetwear',690000)">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1200">
+                    <div class="card-body">
+                        <h3>Quần Cargo Nam</h3>
+                        <div class="price">550000</div>
+                        <button onclick="addToCart('Quần Cargo Nam',550000)">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1200">
+                    <div class="card-body">
+                        <h3>Áo Thun Unisex</h3>
+                        <div class="price">300000</div>
+                        <button onclick="addToCart('Áo Thun Unisex',300000)">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200">
+                    <div class="card-body">
+                        <h3>Váy Nữ</h3>
+                        <div class="price">500000</div>
+                        <button onclick="addToCart('Váy Nữ',500000)">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1200">
+                    <div class="card-body">
+                        <h3>Áo Khoác Nam</h3>
+                        <div class="price">700000</div>
+                        <button onclick="addToCart('Áo Khoác Nam',700000)">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+    </section>
+
+    <section class="cart">
+        <h2>🛒 Giỏ Hàng</h2>
+
+        <div id="cart-items"></div>
+
+        <div class="total">
+            Tổng: <span id="total">0</span> VNĐ
+        </div>
+
+        <button class="checkout-btn" onclick="checkout()">
+            Thanh Toán
+        </button>
+    </section>
+
+    <footer>
+        <p>© 2026 Fashion Shop</p>
+    </footer>
+
+    <script>
+
+        let cart = [];
+        let total = 0;
+
+        function addToCart(name, price) {
+
+            cart.push({ name, price });
+
+            total += price;
+
+            updateCart();
+
+            alert("Đã thêm vào giỏ hàng!");
+        }
+
+        function updateCart() {
+
+            const cartItems = document.getElementById("cart-items");
+            const cartCount = document.getElementById("cart-count");
+            const totalText = document.getElementById("total");
+
+            cartItems.innerHTML = "";
+
+            cart.forEach((item, index) => {
+
+                cartItems.innerHTML += `
+            <div class="cart-item">
+                <span>${item.name}</span>
+                <span>${item.price.toLocaleString()} VNĐ</span>
+            </div>
+        `;
+            });
+
+            cartCount.innerText = cart.length;
+
+            totalText.innerText = total.toLocaleString();
+        }
+
+        function checkout() {
+
+            if (cart.length === 0) {
+                alert("Giỏ hàng đang trống!");
+                return;
+            }
+
+            alert(
+                "Thanh toán thành công!\nTổng tiền: "
+                + total.toLocaleString()
+                + " VNĐ"
+            );
+
+            cart = [];
+            total = 0;
+
+            updateCart();
+        }
+
+    </script>
+
+</body>
+
+</html>
